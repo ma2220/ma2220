@@ -1,6 +1,6 @@
-# Mostafa
+# Mo
 
-CS graduate and developer
+developer
 
 ---
 
